@@ -8,8 +8,8 @@ Task T02 ([#41](https://github.com/truffio/Words6e/issues/41)). This spike measu
 
 ![Final overlay](overlay-final.jpg)
 
-- **Photo:** "Mid-1920s House, Downtown Fort Lauderdale Florida, January 2018 - Interior - Kitchen 02" by Infrogmation of New Orleans, from Wikimedia Commons. Licence: **CC BY 2.0**. The source, licence and attribution text are in [rooms/kitchen/SOURCE.md](../../rooms/kitchen/SOURCE.md).
-- **File:** the original was downloaded unchanged to `rooms/kitchen/photo.jpg` (5184 × 3888 px, 5.8 MB). Its EXIF orientation is 1 (no rotation). The JPEG is a Canon "MPO" file (a multi-picture container); Pillow opens it without problems.
+- **Photo:** "Mid-1920s House, Downtown Fort Lauderdale Florida, January 2018 - Interior - Kitchen 02" by Infrogmation of New Orleans, from Wikimedia Commons. Licence: **CC BY 2.0**. The source, licence and attribution text are in [docs/spike/kitchen/SOURCE.md](../../docs/spike/kitchen/SOURCE.md).
+- **File:** the original was downloaded unchanged to `docs/spike/kitchen/photo.jpg` (5184 × 3888 px, 5.8 MB). Its EXIF orientation is 1 (no rotation). The JPEG is a Canon "MPO" file (a multi-picture container); Pillow opens it without problems.
 - **Why this photo:** it is a real, lived-in home kitchen, not a showroom. The view is frontal and well lit, about 14 list words are clearly visible, and the resolution is high. Other candidates were either showrooms or showed fewer list words.
 
 ## 2. Word list
@@ -190,8 +190,8 @@ The scores are self-assessed. **The parent scores [overlay-final.jpg](overlay-fi
 
 | File | What it is |
 |---|---|
-| `rooms/kitchen/photo.jpg` | The photo (original) |
-| `rooms/kitchen/SOURCE.md` | Source, licence and attribution |
+| `docs/spike/kitchen/photo.jpg` | The photo (original) |
+| `docs/spike/kitchen/SOURCE.md` | Source, licence and attribution |
 | `docs/spike/boxes.json` | Final boxes in original-photo pixels, word list with alternatives, and `notFound` |
 | `docs/spike/overlay-final.jpg` | Final overlay, 2000 × 1500 |
 | `docs/spike/overlay-pass1.jpg` | First-pass overlay (whole image) |
