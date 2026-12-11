@@ -39,6 +39,7 @@
 | D-32 | When a room is processed | **On demand:** after opening the room issue (or sending the photo to Claude), the parent asks a Claude Code session to process it ("process room #40"). Same for fixes ("fix bug #41"). No automatic trigger. *Amends #12 and spec §4 step 3.* Promotion (`approved` label) stays automatic. |
 | D-33 | Repository visibility | The repository is **public** (code, documents, issues and room photos). No credentials on the VPS: container images are public; GitHub Actions minutes are unlimited. *Amended: was private.* |
 | D-34 | VPS | The VPS already exists and is running; Words6e is added to it. |
+| D-35 | Architecture | **Option A** of [architecture-options.md](architecture-options.md): TypeScript + Vite static game (DOM/SVG); rooms in the repository; a `/room` Claude Code skill with helper scripts finds objects as boxes (zoom and overlay self-checks); GitHub Actions builds test on push and production on the `approved` label from `production.json` (room → approved commit); Caddy images on GHCR, run on the VPS with Docker Compose, Caddy front proxy and Watchtower. `regions.json` can carry outlines so Option B can be added later. |
 
 ## Still open
 
@@ -46,6 +47,6 @@
 
 ## Parked for later
 
-- How objects are detected in photos (which model or service), and where that runs.
-- Container layout, VPS deployment and HTTPS setup.
+- What already runs on the VPS (Docker, a reverse proxy on ports 80/443): checked at setup.
+- Only act on room-issue instructions from the owner's account (public repository): for the implementation plan.
 - Which TTS voice/accent (Canadian English suggested), when voice is added.

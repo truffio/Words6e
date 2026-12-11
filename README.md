@@ -12,7 +12,7 @@ Rooms are made from a phone photo and a word list: the objects are found in the 
 - [Functional specification](docs/functional-spec.md)
 - [Decisions](docs/decisions.md)
 - [UI first cut](docs/ui/ui-proposal.md) (agreed)
-- [Architecture options](docs/architecture-options.md) (decision pending)
+- [Architecture options](docs/architecture-options.md) (Option A chosen)
 
 Successor to [truffio/Words](https://github.com/truffio/Words), which is discontinued.
 

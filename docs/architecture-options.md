@@ -170,4 +170,10 @@ Hints (#16): you comment on the bug, then ask a session to "fix bug #41"; it re-
 
 ## 10. Decision
 
-**Pending.** Settled so far: objects are found by Claude Code (D-31), in a session started on demand (D-32).
+**Chosen: Option A, "Claude Code draws boxes"** (2026-12-10, D-35).
+
+- **Key reasons:** the parent reviews every room on the test site before production (D-17, D-18); boxes keep the "never wrong when right" rule safe; it is the fastest way to learn how accurate Claude Code is on real photos.
+- **Built in from the start:** `regions.json` can carry an outline per region, so Option B's segmentation step can be added later without rework.
+- **Accepted risks:** coarse tap regions and highlights for irregular objects; small run-to-run differences between sessions (the committed result is what counts); a session must be started for each room and each fix.
+- **Revisit (move to B)** if more than about 1 word in 10 is visibly off after Claude Code's own checks on the test kitchen and one of the parent's photos, or if box highlights look too crude.
+- Also settled: Claude Code finds the objects (D-31), on demand in a session (D-32); public repository (D-33); existing VPS (D-34).
