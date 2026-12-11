@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-*/
+coverage/
+playwright-report/
+test-results/
+.vite/
+*.log
+.env
+.env.*
+!.env.example
+# agent worktrees and local Claude settings (project skills in .claude/skills stay tracked)
+.claude/worktrees/
+.claude/settings.local.json
+# room processing scratch output
+.room-work/

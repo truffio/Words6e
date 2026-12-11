@@ -40,6 +40,7 @@
 | D-33 | Repository visibility | The repository is **public** (code, documents, issues and room photos). No credentials on the VPS: container images are public; GitHub Actions minutes are unlimited. *Amended: was private.* |
 | D-34 | VPS | The VPS already exists and is running; Words6e is added to it. |
 | D-35 | Architecture | **Option A** of [architecture-options.md](architecture-options.md): TypeScript + Vite static game (DOM/SVG); rooms in the repository; a `/room` Claude Code skill with helper scripts finds objects as boxes (zoom and overlay self-checks); GitHub Actions builds test on push and production on the `approved` label from `production.json` (room → approved commit); Caddy images on GHCR, run on the VPS with Docker Compose, Caddy front proxy and Watchtower. `regions.json` can carry outlines so Option B can be added later. |
+| D-36 | Plan review defaults | Plan PR #39 merged without comments, so the stated defaults apply: M2 and M3 are re-planned after M1; T10 (room skill) waits for the parent's A/B decision after the spike (T02); first real room is the web kitchen photo, the parent's own kitchen at M2; removing a room deletes its files from `rooms/` (history keeps them). |
 
 ## Still open
 
