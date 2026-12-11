@@ -32,8 +32,8 @@ Most of the spec (gameplay rules, scoring, summary, iPad) is ordinary front-end 
 
 Open questions (none blocks choosing an option):
 
-- **Q1. Public or private repository?** With processing in your own session, `gh` is signed in as you, so photos attached to issues download fine either way. Public still gives free unlimited Actions minutes and lets the VPS pull images without credentials; private needs a read-only registry token on the VPS. Your call; nothing else depends on it.
-- **Q2. What already runs on the VPS** (another reverse proxy)? Changes only the last mile of deployment.
+- **Q1. Settled: private** (D-33). Photos download with your `gh` sign-in; the VPS pulls images with a read-only registry token; Actions builds stay well within the 2 000 free minutes a month.
+- **Q2. The VPS already runs** (D-34). Still to check at setup: whether Docker is installed and whether a reverse proxy already holds ports 80/443. If one does, the two sites are added to it instead of a new Caddy; nothing else changes.
 
 ---
 
@@ -163,7 +163,7 @@ Hints (#16): you comment on the bug, then ask a session to "fix bug #41"; it re-
 ## 9. First steps (Option A)
 
 1. **Accuracy spike (in a session, about an hour):** pick a freely licensed kitchen photo with about a dozen Words kitchen words (D-12); in a session, prepare it, have Claude Code box each word with zoom and overlay checks, and look at the overlay together. Repeat with one photo of your own. Decides A vs. B.
-2. **Settle Q1 and Q2,** then the one-time VPS setup: DNS for both subdomains, Docker Compose with Caddy and Watchtower, the test site serving a placeholder page over HTTPS.
+2. **Check the VPS (Q2),** then the one-time setup: DNS for both subdomains, Docker Compose with Caddy and Watchtower, the test site serving a placeholder page over HTTPS.
 3. **Room skill skeleton:** the "New room" issue form, the `/room` skill with the read-issue, download, prepare and status-comment helpers, without detection yet. Proves the GitHub side end to end.
 
 ---
