@@ -1,0 +1,214 @@
+{
+  "photo": {
+    "file": "rooms/kitchen/photo.jpg",
+    "width": 5184,
+    "height": 3888,
+    "units": "original photo pixels, EXIF orientation 1 (none)"
+  },
+  "words": [
+    {
+      "display": "dish rack",
+      "alternatives": [
+        "dish drainer",
+        "drying rack"
+      ]
+    },
+    {
+      "display": "sink",
+      "alternatives": []
+    },
+    {
+      "display": "refrigerator",
+      "alternatives": [
+        "fridge"
+      ]
+    },
+    {
+      "display": "cabinet",
+      "alternatives": []
+    },
+    {
+      "display": "coffee maker",
+      "alternatives": [
+        "coffee machine"
+      ]
+    },
+    {
+      "display": "toaster",
+      "alternatives": []
+    },
+    {
+      "display": "blender",
+      "alternatives": []
+    },
+    {
+      "display": "saucepan",
+      "alternatives": [
+        "sauce pan"
+      ]
+    },
+    {
+      "display": "cutting board",
+      "alternatives": [
+        "chopping board"
+      ]
+    },
+    {
+      "display": "counter",
+      "alternatives": [
+        "countertop",
+        "worktop"
+      ]
+    },
+    {
+      "display": "table",
+      "alternatives": []
+    },
+    {
+      "display": "chair",
+      "alternatives": []
+    },
+    {
+      "display": "dish towel",
+      "alternatives": [
+        "tea towel"
+      ]
+    },
+    {
+      "display": "wall",
+      "alternatives": []
+    },
+    {
+      "display": "microwave oven",
+      "alternatives": [
+        "microwave"
+      ]
+    },
+    {
+      "display": "rolling pin",
+      "alternatives": []
+    }
+  ],
+  "boxes": [
+    {
+      "word": "dish rack",
+      "box": { "x": 3960, "y": 2400, "w": 1000, "h": 390 }
+    },
+    {
+      "word": "sink",
+      "box": { "x": 4140, "y": 2780, "w": 1044, "h": 370 }
+    },
+    {
+      "word": "sink",
+      "box": { "x": 4480, "y": 3150, "w": 704, "h": 390 }
+    },
+    {
+      "word": "refrigerator",
+      "box": { "x": 3260, "y": 1350, "w": 1495, "h": 1290 }
+    },
+    {
+      "word": "refrigerator",
+      "box": { "x": 3260, "y": 2640, "w": 555, "h": 430 }
+    },
+    {
+      "word": "refrigerator",
+      "box": { "x": 3430, "y": 3070, "w": 385, "h": 818 }
+    },
+    {
+      "word": "cabinet",
+      "box": { "x": 0, "y": 920, "w": 1855, "h": 1015 }
+    },
+    {
+      "word": "cabinet",
+      "box": { "x": 3940, "y": 680, "w": 800, "h": 675 }
+    },
+    {
+      "word": "cabinet",
+      "box": { "x": 0, "y": 2620, "w": 1710, "h": 1110 }
+    },
+    {
+      "word": "cabinet",
+      "box": { "x": 3890, "y": 2860, "w": 700, "h": 1028 }
+    },
+    {
+      "word": "cabinet",
+      "box": { "x": 1695, "y": 2325, "w": 490, "h": 1460 }
+    },
+    {
+      "word": "coffee maker",
+      "box": { "x": 1330, "y": 2035, "w": 400, "h": 515 }
+    },
+    {
+      "word": "toaster",
+      "box": { "x": 1055, "y": 2232, "w": 278, "h": 260 }
+    },
+    {
+      "word": "blender",
+      "box": { "x": 300, "y": 2000, "w": 195, "h": 400 }
+    },
+    {
+      "word": "saucepan",
+      "box": { "x": 495, "y": 1910, "w": 225, "h": 355 }
+    },
+    {
+      "word": "saucepan",
+      "box": { "x": 705, "y": 1910, "w": 245, "h": 390 }
+    },
+    {
+      "word": "saucepan",
+      "box": { "x": 960, "y": 1910, "w": 190, "h": 330 }
+    },
+    {
+      "word": "cutting board",
+      "box": { "x": 775, "y": 2480, "w": 570, "h": 110 }
+    },
+    {
+      "word": "counter",
+      "box": { "x": 0, "y": 2470, "w": 1700, "h": 180 }
+    },
+    {
+      "word": "counter",
+      "box": { "x": 3810, "y": 2630, "w": 1374, "h": 190 }
+    },
+    {
+      "word": "counter",
+      "box": { "x": 3850, "y": 2820, "w": 670, "h": 400 }
+    },
+    {
+      "word": "counter",
+      "box": { "x": 4150, "y": 3220, "w": 800, "h": 400 }
+    },
+    {
+      "word": "counter",
+      "box": { "x": 4400, "y": 3620, "w": 784, "h": 268 }
+    },
+    {
+      "word": "table",
+      "box": { "x": 2335, "y": 2265, "w": 970, "h": 745 }
+    },
+    {
+      "word": "chair",
+      "box": { "x": 2170, "y": 2310, "w": 450, "h": 740 }
+    },
+    {
+      "word": "dish towel",
+      "box": { "x": 3770, "y": 2755, "w": 145, "h": 1133 }
+    },
+    {
+      "word": "dish towel",
+      "box": { "x": 0, "y": 2920, "w": 95, "h": 550 }
+    },
+    {
+      "word": "wall",
+      "box": { "x": 0, "y": 380, "w": 3940, "h": 540 }
+    },
+    {
+      "word": "wall",
+      "box": { "x": 1855, "y": 920, "w": 2085, "h": 210 }
+    }
+  ],
+  "notFound": [
+    "microwave oven",
+    "rolling pin"
+  ]
+}
