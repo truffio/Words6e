@@ -28,6 +28,13 @@
 
 | D-22 | How to promote | The parent promotes a room by adding the **`approved` label** to the room's issue; refused while the room has open bugs. |
 | D-23 | First test room as a room issue | The kitchen test room is not a backlog feature: it is the first room issue, submitted through #11 once that exists. |
+| D-24 | Missing words display | On the test site, missing words are listed in a dark strip across the top of the photo (UI option A). |
+| D-25 | Review view layout | Word list beside the photo; tapping a word shows only its region(s); *Show all outlines* shows every region at once (UI option B). |
+| D-26 | After a reveal | The game moves on by itself after about 3 seconds; *Next* skips the wait. |
+| D-27 | Wrong tap names the object | When a wrong tap lands on another object of the room, the feedback names it ("That is the sink."). |
+| D-28 | Words to practise | The round summary lists the words that needed a reveal. |
+| D-29 | Removing a room | A room is removed by closing its issue. |
+| D-30 | UI | The UI first cut in [ui/ui-proposal.md](ui/ui-proposal.md) is agreed. |
 
 ## Still open
 

@@ -44,7 +44,7 @@ Entry points: the site address (bookmark, or the Home Screen icon on the iPad), 
 
 ## 1. Room list
 
-Status: **Proposed**
+Status: **Agreed**
 
 | Production | Test site | Empty |
 |---|---|---|
@@ -68,7 +68,7 @@ Status: **Proposed**
 
 ## 2. Choose an activity
 
-Status: **Proposed**
+Status: **Agreed**
 
 ![](wireframes/activity-pc.svg)
 
@@ -84,7 +84,7 @@ Status: **Proposed**
 
 ## 3. Round: Listen and find
 
-Status: **Proposed**
+Status: **Agreed**
 
 | Challenge | Correct | Wrong | Reveal |
 |---|---|---|---|
@@ -109,7 +109,7 @@ Status: **Proposed**
 
 ## 4. Round: Look and identify
 
-Status: **Proposed**
+Status: **Agreed**
 
 ![](wireframes/identify-pc.svg)
 
@@ -123,7 +123,7 @@ Status: **Proposed**
 
 ## 5. Round: Recall and spell
 
-Status: **Proposed**
+Status: **Agreed**
 
 | Laptop | iPad, keyboard open |
 |---|---|
@@ -141,7 +141,7 @@ Status: **Proposed**
 
 ## 6. Menu during a round
 
-Status: **Proposed**
+Status: **Agreed**
 
 ![](wireframes/menu-pc.svg)
 
@@ -154,7 +154,7 @@ Status: **Proposed**
 
 ## 7. Round summary
 
-Status: **Proposed**
+Status: **Agreed**
 
 ![](wireframes/summary-pc.svg)
 
@@ -169,7 +169,7 @@ Status: **Proposed**
 
 ## 8. Missing words on the photo (test site)
 
-Status: **Proposed: choose A or B**
+Status: **Agreed: option A** (D-24)
 
 | A: strip across the photo (recommended) | B: a sticker per word |
 |---|---|
@@ -189,7 +189,7 @@ Status: **Proposed: choose A or B**
 
 ## 9. Review view (test site)
 
-Status: **Proposed: choose A or B**
+Status: **Agreed: option B** (D-25)
 
 | A: all regions at once | B: word list beside the photo (recommended) |
 |---|---|
@@ -215,7 +215,7 @@ Status: **Proposed: choose A or B**
 
 ## 10. iPad in portrait
 
-Status: **Proposed**
+Status: **Agreed**
 
 ![](wireframes/portrait-ipad.svg)
 
@@ -228,7 +228,7 @@ Status: **Proposed**
 
 ## 11. GitHub: New room issue form (phone)
 
-Status: **Proposed**
+Status: **Agreed**
 
 ![](wireframes/room-issue-form-phone.svg)
 
@@ -243,7 +243,7 @@ Status: **Proposed**
 
 ## 12. GitHub: room issue messages (phone)
 
-Status: **Proposed**
+Status: **Agreed**
 
 ![](wireframes/room-issue-thread-phone.svg)
 
@@ -296,7 +296,11 @@ Status: **Proposed**
 - naming the object that was tapped on a wrong answer ("That is the sink.");
 - the **round pausing** while the menu is open.
 
-## Open questions
+## Decisions on the open questions
+
+All six recommendations agreed (D-24 to D-29).
+
+### Questions as asked
 
 1. **Missing words:** option A (strip) or B (stickers)? I recommend A.
 2. **Review view:** option A (all at once) or B (word list, tap to isolate)? I recommend B.
