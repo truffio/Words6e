@@ -26,9 +26,12 @@
 | D-20 | Sites | Production: **words6e.parjupiter.cloud**. Test: **testwords6e.parjupiter.cloud**. |
 | D-21 | Room list | Rooms are listed in the order they were added. A room can be removed from the game. One child, playing alone. *(Defaults, not objected to.)* |
 
+| D-22 | How to promote | The parent promotes a room by adding the **`approved` label** to the room's issue; refused while the room has open bugs. |
+| D-23 | First test room as a room issue | The kitchen test room is not a backlog feature: it is the first room issue, submitted through #11 once that exists. |
+
 ## Still open
 
-- How the parent says "promote this room" (a label or comment on the room's issue, or merging a change). Not blocking: settled when the backlog is written.
+- None blocking.
 
 ## Parked for later
 
