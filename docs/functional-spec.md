@@ -48,7 +48,7 @@ See the Words concept (WORDS.md) for the full description. In short:
 
 1. The room author takes a **photo** of a real place (e.g. the kitchen) with a phone.
 2. They open a **GitHub issue** with the photo attached and the **list of words** (e.g. *refrigerator / fridge, sink, stove…*), one word per line, alternatives separated by `/`. Or they send both to Claude, who opens the issue. *(D-06, D-14)*
-3. The system **finds each word's object** in the photo and works out where the player can tap it.
+3. The author asks a **Claude Code session** to process the room; Claude Code **finds each word's object** in the photo and works out where the player can tap it. *Amended: see D-31, D-32.*
 4. Each word that can't be found is reported as a **bug** on GitHub. *(D-08)*
 5. If at least one word was found, the room appears on the **test site**. There the author can:
    - see the words that could not be found, **written on the image** (they are never asked in a round) *(D-16)*;

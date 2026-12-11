@@ -35,6 +35,8 @@
 | D-28 | Words to practise | The round summary lists the words that needed a reveal. |
 | D-29 | Removing a room | A room is removed by closing its issue. |
 | D-30 | UI | The UI first cut in [ui/ui-proposal.md](ui/ui-proposal.md) is agreed. |
+| D-31 | Who finds the objects | **Claude Code** identifies the words in the photo and creates the regions. Not on the VPS (which only serves the game) and not a script calling an API. |
+| D-32 | When a room is processed | **On demand:** after opening the room issue (or sending the photo to Claude), the parent asks a Claude Code session to process it ("process room #40"). Same for fixes ("fix bug #41"). No automatic trigger. *Amends #12 and spec §4 step 3.* Promotion (`approved` label) stays automatic. |
 
 ## Still open
 
