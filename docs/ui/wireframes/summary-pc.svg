@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title>Round summary (laptop)</title>
+<rect width="1440" height="900" fill="#f4f4f4"/>
+<rect x="0" y="0" width="1440" height="64" rx="0" fill="#fff" stroke="#ccc" stroke-width="1.5" />
+<text x="720.0" y="41" font-size="24" font-weight="700" fill="#222" text-anchor="middle" >Kitchen  ·  Listen and find</text>
+<rect x="370" y="110" width="700" height="560" rx="24" fill="#fff" stroke="#999" stroke-width="1.5" />
+<text x="430" y="160" font-size="30" font-weight="400" fill="#999" text-anchor="middle" >✦</text>
+<text x="1000" y="180" font-size="30" font-weight="400" fill="#999" text-anchor="middle" >✦</text>
+<text x="470" y="330" font-size="30" font-weight="400" fill="#999" text-anchor="middle" >✦</text>
+<text x="980" y="360" font-size="30" font-weight="400" fill="#999" text-anchor="middle" >✦</text>
+<text x="720" y="140" font-size="30" font-weight="400" fill="#999" text-anchor="middle" >✦</text>
+<circle cx="1085" cy="120" r="13" fill="#d9480f"/>
+<text x="1085" y="125" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >14</text>
+<text x="720" y="230" font-size="56" font-weight="800" fill="#111" text-anchor="middle" >Well done!</text>
+<text x="720" y="330" font-size="80" font-weight="800" fill="#111" text-anchor="middle" >10 / 12</text>
+<text x="720" y="375" font-size="22" font-weight="400" fill="#555" text-anchor="middle" >words found on the first or second try</text>
+<text x="720" y="430" font-size="26" font-weight="600" fill="#333" text-anchor="middle" >Time: 3:05</text>
+<circle cx="870" cy="330" r="13" fill="#d9480f"/>
+<text x="870" y="335" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >15</text>
+<rect x="470" y="490" width="500" height="76" rx="12" fill="#444" stroke="#444" stroke-width="2" />
+<text x="720.0" y="537.8" font-size="28" font-weight="600" fill="#fff" text-anchor="middle" >Play again</text>
+<rect x="470" y="585" width="240" height="64" rx="12" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="590.0" y="624.0" font-size="20" font-weight="600" fill="#222" text-anchor="middle" >Change activity</text>
+<rect x="730" y="585" width="240" height="64" rx="12" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="850.0" y="624.0" font-size="20" font-weight="600" fill="#222" text-anchor="middle" >Change room</text>
+<circle cx="455" cy="490" r="13" fill="#d9480f"/>
+<text x="455" y="495" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >16</text>
+<text x="370" y="720" font-size="14" font-weight="500" fill="#d9480f" text-anchor="start" font-style="italic">The tone celebrates progress whatever the score. A short celebration plays here in M3 (#28).</text>
+<text x="370" y="745" font-size="14" font-weight="500" fill="#d9480f" text-anchor="start" font-style="italic">Open question: list the words that needed a reveal, so the child sees what to practise?</text>
+</svg>

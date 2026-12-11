@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title>Room list (laptop): no rooms yet</title>
+<rect width="1440" height="900" fill="#f4f4f4"/>
+<text x="720.0" y="110" font-size="56" font-weight="800" fill="#222" text-anchor="middle" >Words 6e</text>
+<text x="720.0" y="160" font-size="26" font-weight="500" fill="#555" text-anchor="middle" >Choose a room</text>
+<circle cx="895.0" cy="80" r="13" fill="#d9480f"/>
+<text x="895.0" y="85" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<rect x="470" y="300" width="500" height="220" rx="16" fill="#fff" stroke="#bbb" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="720" y="400" font-size="26" font-weight="600" fill="#555" text-anchor="middle" >No rooms yet.</text>
+<text x="720" y="440" font-size="20" font-weight="400" fill="#777" text-anchor="middle" >Come back soon!</text>
+<circle cx="985" cy="300" r="13" fill="#d9480f"/>
+<text x="985" y="305" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+</svg>

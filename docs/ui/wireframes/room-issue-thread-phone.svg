@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title>Room issue thread (GitHub, phone): status messages</title>
+<rect width="390" height="844" fill="#f4f4f4"/>
+<rect x="0" y="0" width="390" height="56" rx="0" fill="#fff" stroke="#ccc" stroke-width="1.5" />
+<text x="16" y="35" font-size="16" font-weight="600" fill="#222" text-anchor="start" >‹  Room: Kitchen  #40</text>
+<text x="16" y="80" font-size="13" font-weight="600" fill="#555" text-anchor="start" >room · open</text>
+<rect x="16" y="100" width="358" height="190" rx="8" fill="#fff" stroke="#aaa" stroke-width="1.5" />
+<text x="28" y="124" font-size="13" font-weight="700" fill="#555" text-anchor="start" >words6e-bot</text>
+<text x="28" y="150" font-size="15" font-weight="700" fill="#222" text-anchor="start" >On the test site ✓</text>
+<text x="28" y="172" font-size="15" font-weight="400" fill="#222" text-anchor="start" >Found 12 of 14 words.</text>
+<text x="28" y="194" font-size="15" font-weight="400" fill="#222" text-anchor="start" >▸ Play the room</text>
+<text x="28" y="216" font-size="15" font-weight="400" fill="#222" text-anchor="start" >▸ Review the regions</text>
+<text x="28" y="238" font-size="15" font-weight="400" fill="#222" text-anchor="start" >Not found: rolling pin (#41),</text>
+<text x="28" y="260" font-size="15" font-weight="400" fill="#222" text-anchor="start" >colander (#42)</text>
+<circle cx="370" cy="100" r="13" fill="#d9480f"/>
+<text x="370" y="105" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >24</text>
+<rect x="16" y="305" width="358" height="112" rx="8" fill="#fff" stroke="#aaa" stroke-width="1.5" />
+<text x="28" y="329" font-size="13" font-weight="700" fill="#555" text-anchor="start" >truffio</text>
+<text x="28" y="355" font-size="15" font-weight="400" fill="#222" text-anchor="start" >pot is wrong, it&#x27;s the black one</text>
+<text x="28" y="377" font-size="15" font-weight="400" fill="#222" text-anchor="start" >on the stove</text>
+<text x="28" y="399" font-size="15" font-weight="400" fill="#222" text-anchor="start" >(photo of the stove attached)</text>
+<circle cx="370" cy="305" r="13" fill="#d9480f"/>
+<text x="370" y="310" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >25</text>
+<rect x="16" y="432" width="358" height="112" rx="8" fill="#fff" stroke="#aaa" stroke-width="1.5" />
+<text x="28" y="456" font-size="13" font-weight="700" fill="#555" text-anchor="start" >words6e-bot</text>
+<text x="28" y="482" font-size="15" font-weight="700" fill="#222" text-anchor="start" >Updated on the test site ✓</text>
+<text x="28" y="504" font-size="15" font-weight="400" fill="#222" text-anchor="start" >Opened bug #43 for &#x27;pot&#x27;; fixed:</text>
+<text x="28" y="526" font-size="15" font-weight="400" fill="#222" text-anchor="start" >pot found again. Bug #43 closed.</text>
+<rect x="16" y="560" width="358" height="40" rx="8" fill="#eee" stroke="#ccc" stroke-width="1.5" />
+<text x="28" y="586" font-size="14" font-weight="600" fill="#333" text-anchor="start" >truffio added the  approved  label</text>
+<circle cx="370" cy="560" r="13" fill="#d9480f"/>
+<text x="370" y="565" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >26</text>
+<rect x="16" y="615" width="358" height="112" rx="8" fill="#fff" stroke="#aaa" stroke-width="1.5" />
+<text x="28" y="639" font-size="13" font-weight="700" fill="#555" text-anchor="start" >words6e-bot</text>
+<text x="28" y="665" font-size="15" font-weight="700" fill="#222" text-anchor="start" >Can&#x27;t go to production yet</text>
+<text x="28" y="687" font-size="15" font-weight="400" fill="#222" text-anchor="start" >Open bugs: #41 rolling pin,</text>
+<text x="28" y="709" font-size="15" font-weight="400" fill="#222" text-anchor="start" >#42 colander. Fix or remove them.</text>
+<text x="16" y="760" font-size="13" font-weight="500" fill="#d9480f" text-anchor="start" font-style="italic">Once the bugs are closed, adding approved again</text>
+<text x="16" y="778" font-size="13" font-weight="500" fill="#d9480f" text-anchor="start" font-style="italic">puts the room live, with a link to production.</text>
+</svg>

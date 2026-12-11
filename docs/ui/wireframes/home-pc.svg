@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title>Room list (laptop): production</title>
+<rect width="1440" height="900" fill="#f4f4f4"/>
+<text x="720.0" y="110" font-size="56" font-weight="800" fill="#222" text-anchor="middle" >Words 6e</text>
+<text x="720.0" y="160" font-size="26" font-weight="500" fill="#555" text-anchor="middle" >Choose a room</text>
+<circle cx="895.0" cy="80" r="13" fill="#d9480f"/>
+<text x="895.0" y="85" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >1</text>
+<rect x="60.0" y="220" width="300" height="280" rx="16" fill="#fff" stroke="#999" stroke-width="1.5" />
+<rect x="72.0" y="232.0" width="276.0" height="207.00000000000003" rx="0.0" fill="#dedede" stroke="#777" stroke-width="1.2" />
+<rect x="72.0" y="397.6" width="276.0" height="41.400000000000006" rx="0.0" fill="#cbcbcb" stroke="#cbcbcb" stroke-width="1.2" />
+<rect x="149.28" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="183.50400000000002" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="217.728" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="251.95200000000003" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="286.17600000000004" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="234.84" y="296.86" width="33.120000000000005" height="19.32" rx="0.0" fill="#b5b5b5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="237.60000000000002" y="300.448" width="19.32" height="12.144000000000002" rx="0.0" fill="#9c9c9c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="88.56" y="254.08" width="52.440000000000005" height="154.56" rx="2.208" fill="#ececec" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="88.56" y="254.08" width="52.440000000000005" height="55.2" rx="2.208" fill="#e6e6e6" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="134.10000000000002" y="270.64" width="2.208" height="24.840000000000003" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="134.10000000000002" y="320.32" width="2.208" height="33.120000000000005" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="149.28" y="343.78000000000003" width="171.12" height="64.86" rx="0.0" fill="#c9c9c9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="152.04000000000002" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="186.264" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="220.488" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="254.71200000000002" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="288.93600000000004" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="149.28" y="335.5" width="171.12" height="8.280000000000001" rx="0.0" fill="#b8b8b8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="160.32" y="331.36" width="44.160000000000004" height="8.280000000000001" rx="3.8640000000000003" fill="#a9a9a9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="181.02" y="323.08000000000004" width="2.208" height="8.832" rx="0.0" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="226.56" y="323.08000000000004" width="44.160000000000004" height="85.56" rx="0.0" fill="#bdbdbd" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="230.70000000000002" y="353.44" width="35.88" height="41.400000000000006" rx="0.0" fill="#a8a8a8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="236.22000000000003" y="361.72" width="24.840000000000003" height="19.32" rx="0.0" fill="#8f8f8f" stroke="#8a8a8a" stroke-width="1.2" />
+<circle cx="238.15200000000002" cy="318.112" r="7.176" fill="#9a9a9a" stroke="#8a8a8a" stroke-width="1.2"/>
+<rect x="251.4" y="312.04" width="16.560000000000002" height="12.420000000000002" rx="0.0" fill="#8c8c8c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="290.04" y="324.46000000000004" width="19.32" height="11.592" rx="2.208" fill="#b0b0b0" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="237.60000000000002" y="345.16" width="11.040000000000001" height="19.32" rx="0.0" fill="#e9e9e9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="215.52" y="394.84000000000003" width="121.44000000000001" height="7.728000000000001" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="221.04000000000002" y="402.568" width="4.968" height="25.392000000000003" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="325.92" y="402.568" width="4.968" height="25.392000000000003" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="314.88" y="370.0" width="27.6" height="5.5200000000000005" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="317.64" y="375.52" width="4.416" height="60.720000000000006" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="335.58000000000004" y="375.52" width="4.416" height="60.720000000000006" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="314.88" y="408.64" width="27.6" height="4.968" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<text x="84.0" y="427.0" font-size="12" font-weight="400" fill="#777" text-anchor="start" >photo of the room</text>
+<text x="80.0" y="472" font-size="24" font-weight="700" fill="#222" text-anchor="start" >Kitchen</text>
+<text x="340.0" y="472" font-size="16" font-weight="400" fill="#666" text-anchor="end" >12 words</text>
+<rect x="400.0" y="220" width="300" height="280" rx="16" fill="#fff" stroke="#999" stroke-width="1.5" />
+<rect x="412.0" y="232.0" width="276.0" height="207.00000000000003" rx="0.0" fill="#dedede" stroke="#777" stroke-width="1.2" />
+<rect x="412.0" y="397.6" width="276.0" height="41.400000000000006" rx="0.0" fill="#cbcbcb" stroke="#cbcbcb" stroke-width="1.2" />
+<rect x="489.28" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="523.504" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="557.7280000000001" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="591.952" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="626.176" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="574.84" y="296.86" width="33.120000000000005" height="19.32" rx="0.0" fill="#b5b5b5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="577.6" y="300.448" width="19.32" height="12.144000000000002" rx="0.0" fill="#9c9c9c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="428.56" y="254.08" width="52.440000000000005" height="154.56" rx="2.208" fill="#ececec" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="428.56" y="254.08" width="52.440000000000005" height="55.2" rx="2.208" fill="#e6e6e6" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="474.1" y="270.64" width="2.208" height="24.840000000000003" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="474.1" y="320.32" width="2.208" height="33.120000000000005" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="489.28" y="343.78000000000003" width="171.12" height="64.86" rx="0.0" fill="#c9c9c9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="492.04" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="526.264" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="560.488" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="594.712" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="628.936" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="489.28" y="335.5" width="171.12" height="8.280000000000001" rx="0.0" fill="#b8b8b8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="500.32" y="331.36" width="44.160000000000004" height="8.280000000000001" rx="3.8640000000000003" fill="#a9a9a9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="521.02" y="323.08000000000004" width="2.208" height="8.832" rx="0.0" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="566.56" y="323.08000000000004" width="44.160000000000004" height="85.56" rx="0.0" fill="#bdbdbd" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="570.7" y="353.44" width="35.88" height="41.400000000000006" rx="0.0" fill="#a8a8a8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="576.22" y="361.72" width="24.840000000000003" height="19.32" rx="0.0" fill="#8f8f8f" stroke="#8a8a8a" stroke-width="1.2" />
+<circle cx="578.152" cy="318.112" r="7.176" fill="#9a9a9a" stroke="#8a8a8a" stroke-width="1.2"/>
+<rect x="591.4" y="312.04" width="16.560000000000002" height="12.420000000000002" rx="0.0" fill="#8c8c8c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="630.04" y="324.46000000000004" width="19.32" height="11.592" rx="2.208" fill="#b0b0b0" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="577.6" y="345.16" width="11.040000000000001" height="19.32" rx="0.0" fill="#e9e9e9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="555.52" y="394.84000000000003" width="121.44000000000001" height="7.728000000000001" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="561.04" y="402.568" width="4.968" height="25.392000000000003" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="665.9200000000001" y="402.568" width="4.968" height="25.392000000000003" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="654.88" y="370.0" width="27.6" height="5.5200000000000005" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="657.64" y="375.52" width="4.416" height="60.720000000000006" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="675.58" y="375.52" width="4.416" height="60.720000000000006" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="654.88" y="408.64" width="27.6" height="4.968" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<text x="424.0" y="427.0" font-size="12" font-weight="400" fill="#777" text-anchor="start" >photo of the room</text>
+<text x="420.0" y="472" font-size="24" font-weight="700" fill="#222" text-anchor="start" >Bedroom</text>
+<text x="680.0" y="472" font-size="16" font-weight="400" fill="#666" text-anchor="end" >18 words</text>
+<rect x="740.0" y="220" width="300" height="280" rx="16" fill="#fff" stroke="#999" stroke-width="1.5" />
+<rect x="752.0" y="232.0" width="276.0" height="207.00000000000003" rx="0.0" fill="#dedede" stroke="#777" stroke-width="1.2" />
+<rect x="752.0" y="397.6" width="276.0" height="41.400000000000006" rx="0.0" fill="#cbcbcb" stroke="#cbcbcb" stroke-width="1.2" />
+<rect x="829.28" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="863.504" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="897.7280000000001" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="931.952" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="966.176" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="914.84" y="296.86" width="33.120000000000005" height="19.32" rx="0.0" fill="#b5b5b5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="917.6" y="300.448" width="19.32" height="12.144000000000002" rx="0.0" fill="#9c9c9c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="768.56" y="254.08" width="52.440000000000005" height="154.56" rx="2.208" fill="#ececec" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="768.56" y="254.08" width="52.440000000000005" height="55.2" rx="2.208" fill="#e6e6e6" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="814.1" y="270.64" width="2.208" height="24.840000000000003" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="814.1" y="320.32" width="2.208" height="33.120000000000005" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="829.28" y="343.78000000000003" width="171.12" height="64.86" rx="0.0" fill="#c9c9c9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="832.04" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="866.264" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="900.488" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="934.712" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="968.936" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="829.28" y="335.5" width="171.12" height="8.280000000000001" rx="0.0" fill="#b8b8b8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="840.32" y="331.36" width="44.160000000000004" height="8.280000000000001" rx="3.8640000000000003" fill="#a9a9a9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="861.02" y="323.08000000000004" width="2.208" height="8.832" rx="0.0" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="906.56" y="323.08000000000004" width="44.160000000000004" height="85.56" rx="0.0" fill="#bdbdbd" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="910.7" y="353.44" width="35.88" height="41.400000000000006" rx="0.0" fill="#a8a8a8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="916.22" y="361.72" width="24.840000000000003" height="19.32" rx="0.0" fill="#8f8f8f" stroke="#8a8a8a" stroke-width="1.2" />
+<circle cx="918.152" cy="318.112" r="7.176" fill="#9a9a9a" stroke="#8a8a8a" stroke-width="1.2"/>
+<rect x="931.4" y="312.04" width="16.560000000000002" height="12.420000000000002" rx="0.0" fill="#8c8c8c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="970.04" y="324.46000000000004" width="19.32" height="11.592" rx="2.208" fill="#b0b0b0" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="917.6" y="345.16" width="11.040000000000001" height="19.32" rx="0.0" fill="#e9e9e9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="895.52" y="394.84000000000003" width="121.44000000000001" height="7.728000000000001" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="901.04" y="402.568" width="4.968" height="25.392000000000003" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1005.9200000000001" y="402.568" width="4.968" height="25.392000000000003" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="994.88" y="370.0" width="27.6" height="5.5200000000000005" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="997.64" y="375.52" width="4.416" height="60.720000000000006" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1015.58" y="375.52" width="4.416" height="60.720000000000006" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="994.88" y="408.64" width="27.6" height="4.968" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<text x="764.0" y="427.0" font-size="12" font-weight="400" fill="#777" text-anchor="start" >photo of the room</text>
+<text x="760.0" y="472" font-size="24" font-weight="700" fill="#222" text-anchor="start" >Bathroom</text>
+<text x="1020.0" y="472" font-size="16" font-weight="400" fill="#666" text-anchor="end" >15 words</text>
+<rect x="1080.0" y="220" width="300" height="280" rx="16" fill="#fff" stroke="#999" stroke-width="1.5" />
+<rect x="1092.0" y="232.0" width="276.0" height="207.00000000000003" rx="0.0" fill="#dedede" stroke="#777" stroke-width="1.2" />
+<rect x="1092.0" y="397.6" width="276.0" height="41.400000000000006" rx="0.0" fill="#cbcbcb" stroke="#cbcbcb" stroke-width="1.2" />
+<rect x="1169.28" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1203.504" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1237.728" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1271.952" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1306.176" y="248.56" width="34.224000000000004" height="44.160000000000004" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1254.84" y="296.86" width="33.120000000000005" height="19.32" rx="0.0" fill="#b5b5b5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1257.6" y="300.448" width="19.32" height="12.144000000000002" rx="0.0" fill="#9c9c9c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1108.56" y="254.08" width="52.440000000000005" height="154.56" rx="2.208" fill="#ececec" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1108.56" y="254.08" width="52.440000000000005" height="55.2" rx="2.208" fill="#e6e6e6" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1154.1" y="270.64" width="2.208" height="24.840000000000003" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1154.1" y="320.32" width="2.208" height="33.120000000000005" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1169.28" y="343.78000000000003" width="171.12" height="64.86" rx="0.0" fill="#c9c9c9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1172.04" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1206.2640000000001" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1240.488" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1274.712" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1308.936" y="347.92" width="28.704" height="56.580000000000005" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1169.28" y="335.5" width="171.12" height="8.280000000000001" rx="0.0" fill="#b8b8b8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1180.32" y="331.36" width="44.160000000000004" height="8.280000000000001" rx="3.8640000000000003" fill="#a9a9a9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1201.02" y="323.08000000000004" width="2.208" height="8.832" rx="0.0" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1246.56" y="323.08000000000004" width="44.160000000000004" height="85.56" rx="0.0" fill="#bdbdbd" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1250.7" y="353.44" width="35.88" height="41.400000000000006" rx="0.0" fill="#a8a8a8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1256.22" y="361.72" width="24.840000000000003" height="19.32" rx="0.0" fill="#8f8f8f" stroke="#8a8a8a" stroke-width="1.2" />
+<circle cx="1258.152" cy="318.112" r="7.176" fill="#9a9a9a" stroke="#8a8a8a" stroke-width="1.2"/>
+<rect x="1271.4" y="312.04" width="16.560000000000002" height="12.420000000000002" rx="0.0" fill="#8c8c8c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1310.04" y="324.46000000000004" width="19.32" height="11.592" rx="2.208" fill="#b0b0b0" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1257.6" y="345.16" width="11.040000000000001" height="19.32" rx="0.0" fill="#e9e9e9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1235.52" y="394.84000000000003" width="121.44000000000001" height="7.728000000000001" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1241.04" y="402.568" width="4.968" height="25.392000000000003" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1345.92" y="402.568" width="4.968" height="25.392000000000003" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1334.88" y="370.0" width="27.6" height="5.5200000000000005" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1337.64" y="375.52" width="4.416" height="60.720000000000006" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1355.58" y="375.52" width="4.416" height="60.720000000000006" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1334.88" y="408.64" width="27.6" height="4.968" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<text x="1104.0" y="427.0" font-size="12" font-weight="400" fill="#777" text-anchor="start" >photo of the room</text>
+<text x="1100.0" y="472" font-size="24" font-weight="700" fill="#222" text-anchor="start" >Living room</text>
+<text x="1360.0" y="472" font-size="16" font-weight="400" fill="#666" text-anchor="end" >20 words</text>
+<circle cx="45.0" cy="220" r="13" fill="#d9480f"/>
+<text x="45.0" y="225" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >2</text>
+<circle cx="378.0" cy="466" r="13" fill="#d9480f"/>
+<text x="378.0" y="471" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >3</text>
+<text x="40" y="870" font-size="14" font-weight="500" fill="#d9480f" text-anchor="start" font-style="italic">Rooms in the order they were added. Tap a room to choose an activity.</text>
+</svg>

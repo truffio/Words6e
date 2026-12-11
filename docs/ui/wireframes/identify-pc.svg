@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+<title>Look and identify (laptop)</title>
+<rect width="1440" height="900" fill="#f4f4f4"/>
+<rect x="0" y="0" width="1440" height="64" rx="0" fill="#fff" stroke="#ccc" stroke-width="1.5" />
+<rect x="20" y="10" width="120" height="44" rx="12" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="80.0" y="38.3" font-size="18" font-weight="600" fill="#222" text-anchor="middle" >☰  Menu</text>
+<text x="720.0" y="41" font-size="24" font-weight="700" fill="#222" text-anchor="middle" >Kitchen  ·  Look and identify</text>
+<text x="1410" y="41" font-size="20" font-weight="600" fill="#222" text-anchor="end" >Correct 4 / 6   ·   1:32</text>
+<rect x="0" y="64" width="1440" height="70" rx="0" fill="#fff" stroke="#ccc" stroke-width="1.5" />
+<text x="720.0" y="110" font-size="32" font-weight="700" fill="#111" text-anchor="middle" >What is this?</text>
+<rect x="322.6666666666667" y="144.0" width="794.6666666666666" height="596.0" rx="0.0" fill="#dedede" stroke="#777" stroke-width="1.2" />
+<rect x="322.6666666666667" y="620.8" width="794.6666666666666" height="119.19999999999999" rx="0.0" fill="#cbcbcb" stroke="#cbcbcb" stroke-width="1.2" />
+<rect x="545.1733333333334" y="191.68" width="98.53866666666666" height="127.14666666666666" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="643.712" y="191.68" width="98.53866666666666" height="127.14666666666666" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="742.2506666666667" y="191.68" width="98.53866666666666" height="127.14666666666666" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="840.7893333333334" y="191.68" width="98.53866666666666" height="127.14666666666666" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="939.328" y="191.68" width="98.53866666666666" height="127.14666666666666" rx="0.0" fill="#c4c4c4" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="791.52" y="330.74666666666667" width="95.36" height="55.626666666666665" rx="0.0" fill="#b5b5b5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="799.4666666666667" y="341.0773333333333" width="55.626666666666665" height="34.965333333333334" rx="0.0" fill="#9c9c9c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="370.3466666666667" y="207.57333333333332" width="150.98666666666665" height="445.0133333333333" rx="6.357333333333333" fill="#ececec" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="370.3466666666667" y="207.57333333333332" width="150.98666666666665" height="158.93333333333334" rx="6.357333333333333" fill="#e6e6e6" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="501.4666666666667" y="255.25333333333333" width="6.357333333333333" height="71.52" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="501.4666666666667" y="398.2933333333333" width="6.357333333333333" height="95.36" rx="0.0" fill="#999" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="545.1733333333334" y="465.84" width="492.6933333333333" height="186.74666666666667" rx="0.0" fill="#c9c9c9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="553.12" y="477.76" width="82.64533333333333" height="162.90666666666667" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="651.6586666666667" y="477.76" width="82.64533333333333" height="162.90666666666667" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="750.1973333333333" y="477.76" width="82.64533333333333" height="162.90666666666667" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="848.7360000000001" y="477.76" width="82.64533333333333" height="162.90666666666667" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="947.2746666666667" y="477.76" width="82.64533333333333" height="162.90666666666667" rx="0.0" fill="#d2d2d2" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="545.1733333333334" y="442.0" width="492.6933333333333" height="23.84" rx="0.0" fill="#b8b8b8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="576.96" y="430.08" width="127.14666666666666" height="23.84" rx="11.125333333333334" fill="#a9a9a9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="636.56" y="406.24" width="6.357333333333333" height="25.429333333333332" rx="0.0" fill="#8a8a8a" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="767.6800000000001" y="406.24" width="127.14666666666666" height="246.34666666666666" rx="0.0" fill="#bdbdbd" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="779.6" y="493.6533333333333" width="103.30666666666666" height="119.19999999999999" rx="0.0" fill="#a8a8a8" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="795.4933333333333" y="517.4933333333333" width="71.52" height="55.626666666666665" rx="0.0" fill="#8f8f8f" stroke="#8a8a8a" stroke-width="1.2" />
+<circle cx="801.056" cy="391.936" r="20.66133333333333" fill="#9a9a9a" stroke="#8a8a8a" stroke-width="1.2"/>
+<rect x="839.2" y="374.4533333333333" width="47.68" height="35.76" rx="0.0" fill="#8c8c8c" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="950.4533333333334" y="410.2133333333333" width="55.626666666666665" height="33.376" rx="6.357333333333333" fill="#b0b0b0" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="799.4666666666667" y="469.81333333333333" width="31.786666666666665" height="55.626666666666665" rx="0.0" fill="#e9e9e9" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="735.8933333333333" y="612.8533333333332" width="349.6533333333333" height="22.250666666666667" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="751.7866666666666" y="635.104" width="14.303999999999998" height="73.10933333333332" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1053.76" y="635.104" width="14.303999999999998" height="73.10933333333332" rx="0.0" fill="#a5a5a5" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1021.9733333333334" y="541.3333333333333" width="79.46666666666667" height="15.893333333333333" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1029.92" y="557.2266666666667" width="12.714666666666666" height="174.82666666666665" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1081.5733333333333" y="557.2266666666667" width="12.714666666666666" height="174.82666666666665" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<rect x="1021.9733333333334" y="652.5866666666666" width="79.46666666666667" height="14.303999999999998" rx="0.0" fill="#9e9e9e" stroke="#8a8a8a" stroke-width="1.2" />
+<text x="334.6666666666667" y="728.0" font-size="12" font-weight="400" fill="#777" text-anchor="start" >photo of the room</text>
+<path fill="#000" fill-opacity="0.45" fill-rule="evenodd" d="M322.6666666666667,144.0h794.6666666666666v596.0h-794.6666666666666z M942.4533333333334,402.2133333333333h71.62666666666667v49.376h-71.62666666666667z"/>
+<rect x="942.4533333333334" y="402.2133333333333" width="71.62666666666667" height="49.376" rx="10" fill="none" stroke="#111" stroke-width="5" />
+<rect x="934.4533333333334" y="394.2133333333333" width="87.62666666666667" height="65.376" rx="14" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="10 6"/>
+<circle cx="1021.9733333333334" cy="390.2133333333333" r="13" fill="#d9480f"/>
+<text x="1021.9733333333334" y="395.2133333333333" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >10</text>
+<rect x="0" y="750" width="1440" height="150" rx="0" fill="#fff" stroke="#ccc" stroke-width="1.5" />
+<rect x="75.0" y="785" width="300" height="80" rx="12" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="225.0" y="834.8" font-size="28" font-weight="600" fill="#222" text-anchor="middle" >tea kettle</text>
+<rect x="405.0" y="785" width="300" height="80" rx="12" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="555.0" y="834.8" font-size="28" font-weight="600" fill="#222" text-anchor="middle" >toaster</text>
+<rect x="735.0" y="785" width="300" height="80" rx="12" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="885.0" y="834.8" font-size="28" font-weight="600" fill="#222" text-anchor="middle" >microwave oven</text>
+<rect x="1065.0" y="785" width="300" height="80" rx="12" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="1215.0" y="834.8" font-size="28" font-weight="600" fill="#222" text-anchor="middle" >sink</text>
+<circle cx="57.0" cy="785" r="13" fill="#d9480f"/>
+<text x="57.0" y="790" font-size="14" font-weight="700" fill="#fff" text-anchor="middle" >11</text>
+<text x="40" y="894" font-size="14" font-weight="500" fill="#d9480f" text-anchor="start" font-style="italic">3 or 4 large word buttons. Wrong choice: that button shakes and is greyed out; the child picks again.</text>
+</svg>
