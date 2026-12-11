@@ -1,0 +1,44 @@
+{
+  "name": "words6e",
+  "version": "0.0.0",
+  "private": true,
+  "description": "English vocabulary game on photos of real rooms.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.core.json && tsc -p tsconfig.node.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "npm run build && playwright test",
+    "validate:rooms": "tsx schemas/validate-rooms.ts",
+    "build:rooms": "node -e \"console.log('not implemented: T04'); process.exit(1)\"",
+    "fixtures": "tsx tests/fixtures/make-fixtures.ts",
+    "fixtures:data": "tsx tests/fixtures/use-game-data.ts"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "sharp": "0.35.6"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.0",
+    "@types/node": "24.19.5",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.2.0",
+    "globals": "17.15.0",
+    "happy-dom": "21.0.4",
+    "prettier": "3.10.2",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}

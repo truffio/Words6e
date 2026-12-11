@@ -14,6 +14,23 @@ Rooms are made from a phone photo and a word list: the objects are found in the 
 - [UI first cut](docs/ui/ui-proposal.md) (agreed)
 - [Architecture options](docs/architecture-options.md) (Option A chosen)
 
+## Development
+
+Node 24 and npm. TypeScript + Vite (no framework), Vitest, Playwright, ESLint + Prettier. Conventions and the contract between parts: [docs/conventions.md](docs/conventions.md).
+
+```sh
+npm ci                                  # install
+npm run dev                             # dev server (test site mode)
+npm run lint && npm run typecheck       # ESLint + Prettier check, TypeScript
+npm test                                # unit and component tests (Vitest)
+npm run validate:rooms                  # check rooms/ and the fixtures against the schemas
+VITE_SITE_MODE=prod npm run build       # build the production site into dist/ (default: test)
+npx playwright install chromium         # once
+npm run test:e2e                        # build, serve and run the end-to-end tests
+npm run fixtures                        # regenerate tests/fixtures from tests/fixtures/scenes.ts
+npm run fixtures:data -- test           # copy fixture game data into public/data for dev
+```
+
 Successor to [truffio/Words](https://github.com/truffio/Words), which is discontinued.
 
 ## Backlog

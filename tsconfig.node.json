@@ -1,0 +1,17 @@
+{
+  // Node-side code: tools, tests, scripts and config files.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "types": ["node", "vite/client"]
+  },
+  "include": [
+    "tests",
+    "tools",
+    "schemas",
+    "deploy",
+    "vite.config.ts",
+    "vitest.config.ts",
+    "playwright.config.ts"
+  ]
+}

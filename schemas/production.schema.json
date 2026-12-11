@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/truffio/Words6e/schemas/production.schema.json",
+  "title": "Words6e production.json",
+  "description": "Rooms promoted to production, each with the commit its approved version was taken from. Written by the promotion and removal workflows; read by the production build.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["rooms"],
+  "properties": {
+    "rooms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "issue", "commit"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "issue": { "type": "integer", "minimum": 1 },
+          "commit": {
+            "description": "Full 40-character commit SHA.",
+            "type": "string",
+            "pattern": "^[0-9a-f]{40}$"
+          }
+        }
+      }
+    }
+  }
+}
