@@ -37,7 +37,7 @@
 | D-30 | UI | The UI first cut in [ui/ui-proposal.md](ui/ui-proposal.md) is agreed. |
 | D-31 | Who finds the objects | **Claude Code** identifies the words in the photo and creates the regions. Not on the VPS (which only serves the game) and not a script calling an API. |
 | D-32 | When a room is processed | **On demand:** after opening the room issue (or sending the photo to Claude), the parent asks a Claude Code session to process it ("process room #40"). Same for fixes ("fix bug #41"). No automatic trigger. *Amends #12 and spec §4 step 3.* Promotion (`approved` label) stays automatic. |
-| D-33 | Repository visibility | The repository stays **private**. Consequences: the VPS pulls container images with a read-only registry token; GitHub Actions runs within the free private-repo minutes. |
+| D-33 | Repository visibility | The repository is **public** (code, documents, issues and room photos). No credentials on the VPS: container images are public; GitHub Actions minutes are unlimited. *Amended: was private.* |
 | D-34 | VPS | The VPS already exists and is running; Words6e is added to it. |
 
 ## Still open

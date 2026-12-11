@@ -32,7 +32,7 @@ Most of the spec (gameplay rules, scoring, summary, iPad) is ordinary front-end 
 
 Open questions (none blocks choosing an option):
 
-- **Q1. Settled: private** (D-33). Photos download with your `gh` sign-in; the VPS pulls images with a read-only registry token; Actions builds stay well within the 2 000 free minutes a month.
+- **Q1. Settled: public** (D-33). Container images are public, so the VPS pulls them with no credentials; GitHub Actions minutes are unlimited.
 - **Q2. The VPS already runs** (D-34). Still to check at setup: whether Docker is installed and whether a reverse proxy already holds ports 80/443. If one does, the two sites are added to it instead of a new Caddy; nothing else changes.
 
 ---
