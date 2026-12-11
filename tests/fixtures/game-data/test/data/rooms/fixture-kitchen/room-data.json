@@ -1,0 +1,272 @@
+{
+  "id": "fixture-kitchen",
+  "name": "Fixture kitchen",
+  "image": {
+    "url": "data/rooms/fixture-kitchen/photo.webp",
+    "width": 1600,
+    "height": 1200
+  },
+  "words": [
+    {
+      "id": "refrigerator",
+      "display": "refrigerator",
+      "accepted": [
+        "refrigerator",
+        "fridge"
+      ]
+    },
+    {
+      "id": "stove",
+      "display": "stove",
+      "accepted": [
+        "stove"
+      ]
+    },
+    {
+      "id": "oven",
+      "display": "oven",
+      "accepted": [
+        "oven"
+      ]
+    },
+    {
+      "id": "pot",
+      "display": "pot",
+      "accepted": [
+        "pot"
+      ]
+    },
+    {
+      "id": "chair",
+      "display": "chair",
+      "accepted": [
+        "chair"
+      ]
+    },
+    {
+      "id": "toaster",
+      "display": "toaster",
+      "accepted": [
+        "toaster"
+      ]
+    },
+    {
+      "id": "sink",
+      "display": "sink",
+      "accepted": [
+        "sink"
+      ]
+    },
+    {
+      "id": "cabinet",
+      "display": "cabinet",
+      "accepted": [
+        "cabinet"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "word": "refrigerator",
+      "box": {
+        "x": 60,
+        "y": 180,
+        "w": 300,
+        "h": 820
+      },
+      "tap": {
+        "x": 60,
+        "y": 180,
+        "w": 300,
+        "h": 820
+      }
+    },
+    {
+      "word": "stove",
+      "box": {
+        "x": 420,
+        "y": 470,
+        "w": 360,
+        "h": 530
+      },
+      "tap": {
+        "x": 420,
+        "y": 470,
+        "w": 360,
+        "h": 530
+      }
+    },
+    {
+      "word": "oven",
+      "box": {
+        "x": 450,
+        "y": 680,
+        "w": 300,
+        "h": 280
+      },
+      "tap": {
+        "x": 450,
+        "y": 680,
+        "w": 300,
+        "h": 280
+      }
+    },
+    {
+      "word": "pot",
+      "box": {
+        "x": 480,
+        "y": 505,
+        "w": 160,
+        "h": 95
+      },
+      "tap": {
+        "x": 480,
+        "y": 505,
+        "w": 160,
+        "h": 95
+      },
+      "outline": [
+        [
+          480,
+          530
+        ],
+        [
+          500,
+          530
+        ],
+        [
+          500,
+          505
+        ],
+        [
+          620,
+          505
+        ],
+        [
+          620,
+          530
+        ],
+        [
+          640,
+          530
+        ],
+        [
+          640,
+          545
+        ],
+        [
+          620,
+          545
+        ],
+        [
+          620,
+          600
+        ],
+        [
+          500,
+          600
+        ],
+        [
+          500,
+          545
+        ],
+        [
+          480,
+          545
+        ]
+      ]
+    },
+    {
+      "word": "chair",
+      "box": {
+        "x": 1290,
+        "y": 700,
+        "w": 130,
+        "h": 380
+      },
+      "tap": {
+        "x": 1290,
+        "y": 700,
+        "w": 130,
+        "h": 380
+      }
+    },
+    {
+      "word": "chair",
+      "box": {
+        "x": 1440,
+        "y": 700,
+        "w": 130,
+        "h": 380
+      },
+      "tap": {
+        "x": 1440,
+        "y": 700,
+        "w": 130,
+        "h": 380
+      }
+    },
+    {
+      "word": "toaster",
+      "box": {
+        "x": 1170,
+        "y": 555,
+        "w": 60,
+        "h": 45
+      },
+      "tap": {
+        "x": 1168,
+        "y": 545.5,
+        "w": 64,
+        "h": 64
+      }
+    },
+    {
+      "word": "sink",
+      "box": {
+        "x": 900,
+        "y": 520,
+        "w": 220,
+        "h": 110
+      },
+      "tap": {
+        "x": 900,
+        "y": 520,
+        "w": 220,
+        "h": 110
+      }
+    },
+    {
+      "word": "cabinet",
+      "box": {
+        "x": 840,
+        "y": 120,
+        "w": 400,
+        "h": 240
+      },
+      "tap": {
+        "x": 840,
+        "y": 120,
+        "w": 400,
+        "h": 240
+      }
+    }
+  ],
+  "missing": [
+    "rolling pin",
+    "colander"
+  ],
+  "issue": 9001,
+  "notFound": [
+    {
+      "word": "rolling-pin",
+      "display": "rolling pin",
+      "bug": 9011
+    },
+    {
+      "word": "colander",
+      "display": "colander",
+      "bug": 9012
+    }
+  ]
+}

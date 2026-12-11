@@ -1,0 +1,54 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Lint, typecheck, unit tests, room validation, builds
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Lint (ESLint + Prettier)
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Validate rooms and fixtures
+        run: npm run validate:rooms
+
+      - name: Build (test site)
+        run: npm run build -- --outDir dist-test
+        env:
+          VITE_SITE_MODE: test
+
+      - name: Build (production site)
+        run: npm run build -- --outDir dist-prod
+        env:
+          VITE_SITE_MODE: prod
+
+      - name: Check site-mode markers
+        run: |
+          grep -q 'data-site-mode="test"' dist-test/index.html
+          grep -q 'data-site-mode="prod"' dist-prod/index.html

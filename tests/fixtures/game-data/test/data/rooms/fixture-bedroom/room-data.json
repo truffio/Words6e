@@ -1,0 +1,105 @@
+{
+  "id": "fixture-bedroom",
+  "name": "Fixture bedroom",
+  "image": {
+    "url": "data/rooms/fixture-bedroom/photo.webp",
+    "width": 1200,
+    "height": 800
+  },
+  "words": [
+    {
+      "id": "bed",
+      "display": "bed",
+      "accepted": [
+        "bed"
+      ]
+    },
+    {
+      "id": "pillow",
+      "display": "pillow",
+      "accepted": [
+        "pillow"
+      ]
+    },
+    {
+      "id": "lamp",
+      "display": "lamp",
+      "accepted": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "wardrobe",
+      "display": "wardrobe",
+      "accepted": [
+        "wardrobe",
+        "closet"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "word": "bed",
+      "box": {
+        "x": 100,
+        "y": 420,
+        "w": 620,
+        "h": 300
+      },
+      "tap": {
+        "x": 100,
+        "y": 420,
+        "w": 620,
+        "h": 300
+      }
+    },
+    {
+      "word": "pillow",
+      "box": {
+        "x": 130,
+        "y": 440,
+        "w": 160,
+        "h": 80
+      },
+      "tap": {
+        "x": 130,
+        "y": 440,
+        "w": 160,
+        "h": 80
+      }
+    },
+    {
+      "word": "lamp",
+      "box": {
+        "x": 800,
+        "y": 300,
+        "w": 120,
+        "h": 260
+      },
+      "tap": {
+        "x": 800,
+        "y": 300,
+        "w": 120,
+        "h": 260
+      }
+    },
+    {
+      "word": "wardrobe",
+      "box": {
+        "x": 960,
+        "y": 80,
+        "w": 200,
+        "h": 640
+      },
+      "tap": {
+        "x": 960,
+        "y": 80,
+        "w": 200,
+        "h": 640
+      }
+    }
+  ],
+  "missing": [],
+  "issue": 9002,
+  "notFound": []
+}

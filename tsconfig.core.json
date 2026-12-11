@@ -1,0 +1,9 @@
+{
+  // The rules core must run without a DOM (plain ES lib, no browser or Node types).
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "types": []
+  },
+  "include": ["src/core"]
+}

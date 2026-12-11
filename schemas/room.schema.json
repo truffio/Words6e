@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/truffio/Words6e/schemas/room.schema.json",
+  "title": "Words6e room: rooms/<id>/room.json",
+  "description": "A room's identity and word list, in submission order. Cross-file rules (ids = slugs, display = first accepted spelling, ...) are checked by validateRoom in src/shared/validate-room.ts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "issue", "words"],
+  "properties": {
+    "id": {
+      "description": "Room id: a slug, equal to the room's folder name.",
+      "$ref": "#/$defs/slug"
+    },
+    "name": {
+      "description": "Room name as written in the issue.",
+      "$ref": "#/$defs/text"
+    },
+    "issue": {
+      "description": "Number of the room's GitHub issue.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "words": {
+      "description": "Words in submission order.",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/word" }
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "word": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "display", "accepted"],
+      "properties": {
+        "id": {
+          "description": "Slug of display, unique in the room.",
+          "$ref": "#/$defs/slug"
+        },
+        "display": {
+          "description": "Spelling shown in prompts; equal to accepted[0].",
+          "$ref": "#/$defs/text"
+        },
+        "accepted": {
+          "description": "Every accepted spelling, display first.",
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/text" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "rooms": [
+    {
+      "id": "fixture-kitchen",
+      "name": "Fixture kitchen",
+      "thumb": "data/rooms/fixture-kitchen/thumb.webp",
+      "wordCount": 8,
+      "missingCount": 2
+    },
+    {
+      "id": "fixture-bedroom",
+      "name": "Fixture bedroom",
+      "thumb": "data/rooms/fixture-bedroom/thumb.webp",
+      "wordCount": 4,
+      "missingCount": 0
+    }
+  ]
+}

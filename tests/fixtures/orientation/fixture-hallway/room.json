@@ -1,0 +1,28 @@
+{
+  "id": "fixture-hallway",
+  "name": "Fixture hallway",
+  "issue": 9003,
+  "words": [
+    {
+      "id": "door",
+      "display": "door",
+      "accepted": [
+        "door"
+      ]
+    },
+    {
+      "id": "coat",
+      "display": "coat",
+      "accepted": [
+        "coat"
+      ]
+    },
+    {
+      "id": "umbrella",
+      "display": "umbrella",
+      "accepted": [
+        "umbrella"
+      ]
+    }
+  ]
+}

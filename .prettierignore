@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-*/
+public/data/
+test-results/
+playwright-report/
+package-lock.json
+# Documents are written by hand (and by the planning skills); not reformatted.
+*.md
+docs/
+# Room data is written by tools and checked by the schemas, not formatted by hand.
+rooms/
+tests/fixtures/**/*.json
+production.json

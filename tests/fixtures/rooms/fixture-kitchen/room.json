@@ -1,0 +1,78 @@
+{
+  "id": "fixture-kitchen",
+  "name": "Fixture kitchen",
+  "issue": 9001,
+  "words": [
+    {
+      "id": "refrigerator",
+      "display": "refrigerator",
+      "accepted": [
+        "refrigerator",
+        "fridge"
+      ]
+    },
+    {
+      "id": "stove",
+      "display": "stove",
+      "accepted": [
+        "stove"
+      ]
+    },
+    {
+      "id": "oven",
+      "display": "oven",
+      "accepted": [
+        "oven"
+      ]
+    },
+    {
+      "id": "pot",
+      "display": "pot",
+      "accepted": [
+        "pot"
+      ]
+    },
+    {
+      "id": "rolling-pin",
+      "display": "rolling pin",
+      "accepted": [
+        "rolling pin"
+      ]
+    },
+    {
+      "id": "chair",
+      "display": "chair",
+      "accepted": [
+        "chair"
+      ]
+    },
+    {
+      "id": "toaster",
+      "display": "toaster",
+      "accepted": [
+        "toaster"
+      ]
+    },
+    {
+      "id": "sink",
+      "display": "sink",
+      "accepted": [
+        "sink"
+      ]
+    },
+    {
+      "id": "colander",
+      "display": "colander",
+      "accepted": [
+        "colander"
+      ]
+    },
+    {
+      "id": "cabinet",
+      "display": "cabinet",
+      "accepted": [
+        "cabinet"
+      ]
+    }
+  ]
+}

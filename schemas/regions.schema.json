@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/truffio/Words6e/schemas/regions.schema.json",
+  "title": "Words6e room regions: rooms/<id>/regions.json",
+  "description": "Where each word's object is in the photo, and which words were not found. Coordinates are pixels of the original photo after EXIF orientation, origin top-left. Cross-file rules (word ids exist, inside the photo, ...) are checked by validateRoom in src/shared/validate-room.ts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["photo", "regions", "notFound"],
+  "properties": {
+    "photo": {
+      "description": "Size of the photo after EXIF orientation.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "regions": {
+      "description": "Regions of found words. A word may have several regions.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/region" }
+    },
+    "notFound": {
+      "description": "Words of room.json that could not be found in the photo.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/notFound" }
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "box": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["x", "y", "w", "h"],
+      "properties": {
+        "x": { "type": "integer", "minimum": 0 },
+        "y": { "type": "integer", "minimum": 0 },
+        "w": { "type": "integer", "minimum": 1 },
+        "h": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "point": {
+      "type": "array",
+      "prefixItems": [
+        { "type": "integer", "minimum": 0 },
+        { "type": "integer", "minimum": 0 }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "region": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "box"],
+      "properties": {
+        "word": {
+          "description": "Id of a word of room.json.",
+          "$ref": "#/$defs/slug"
+        },
+        "box": { "$ref": "#/$defs/box" },
+        "outline": {
+          "description": "Optional polygon around the object (Option B), inside the photo.",
+          "type": "array",
+          "minItems": 3,
+          "items": { "$ref": "#/$defs/point" }
+        },
+        "confidence": {
+          "enum": ["high", "low"]
+        }
+      }
+    },
+    "notFound": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word"],
+      "properties": {
+        "word": {
+          "description": "Id of a word of room.json.",
+          "$ref": "#/$defs/slug"
+        },
+        "bug": {
+          "description": "Number of the bug issue; absent until the bug is opened.",
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  }
+}

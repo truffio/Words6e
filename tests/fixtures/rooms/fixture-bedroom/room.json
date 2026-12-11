@@ -1,0 +1,36 @@
+{
+  "id": "fixture-bedroom",
+  "name": "Fixture bedroom",
+  "issue": 9002,
+  "words": [
+    {
+      "id": "bed",
+      "display": "bed",
+      "accepted": [
+        "bed"
+      ]
+    },
+    {
+      "id": "pillow",
+      "display": "pillow",
+      "accepted": [
+        "pillow"
+      ]
+    },
+    {
+      "id": "lamp",
+      "display": "lamp",
+      "accepted": [
+        "lamp"
+      ]
+    },
+    {
+      "id": "wardrobe",
+      "display": "wardrobe",
+      "accepted": [
+        "wardrobe",
+        "closet"
+      ]
+    }
+  ]
+}
